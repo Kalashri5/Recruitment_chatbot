@@ -1,51 +1,88 @@
-.app {
+/* Main App Container */
+.app-container {
+  display: flex;
   min-height: 100vh;
-  background: linear-gradient(to bottom right, #eff6ff, #eef2ff, #faf5ff);
+  background: #f9fafb;
 }
 
-.app-header {
-  background: white;
-  border-bottom: 1px solid #e5e7eb;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+/* Main Content Area */
+.main-content {
+  flex: 1;
+  margin-left: 260px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-.app-header-content {
-  max-width: 1400px;
+.page-content {
+  flex: 1;
+  background: #f9fafb;
+  overflow-y: auto;
+}
+
+/* Chatbot Page Container */
+.chatbot-page-container {
+  padding: 32px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 24px 16px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
 }
 
-.app-logo {
-  width: 48px;
-  height: 48px;
-  background: linear-gradient(to bottom right, #2563eb, #4f46e5);
-  border-radius: 12px;
+/* Coming Soon Container */
+.coming-soon-container {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: white;
+  padding: 100px 20px;
+  text-align: center;
 }
 
-.app-title {
-  font-size: 24px;
+.coming-soon-container h2 {
+  font-size: 32px;
   font-weight: 700;
-  color: #111827;
+  color: #1f2937;
+  margin: 0 0 12px 0;
+}
+
+.coming-soon-container p {
+  font-size: 16px;
+  color: #6b7280;
   margin: 0;
 }
 
-.app-subtitle {
-  font-size: 14px;
-  color: #6b7280;
-  margin: 4px 0 0 0;
+/* Search Results Banner */
+.search-results-banner {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.app-content {
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 32px 16px;
+.search-results-banner p {
+  margin: 0;
+  color: #1e40af;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.search-results-banner button {
+  padding: 6px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-results-banner button:hover {
+  background: #1d4ed8;
 }
 
 .job-selector {
